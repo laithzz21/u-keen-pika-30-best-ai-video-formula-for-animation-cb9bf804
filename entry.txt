@@ -1,0 +1,9 @@
+Milo and the Rain Lantern - FORMULA: [Char]+[Style]+[Action]+[Camera]+[Light]+[Audio]; never rewrite locks.
+CharLock: sheet=front/side/3-4/expressions; seed=4217 fixed; ref image every gen; 'small orange tabby Milo, big green eyes, blue knitted scarf, same face/fur/scarf'.
+StyleLock: 'Pixar-style 3D, soft warm light, 9:16, 24fps, 1080x1920, smooth motion, no morph/text'.
+Tools/workflow: sheet in Midjourney/Flux -> image-to-video Runway/Kling (ref+seed, motion 4/10, cfg 7, 5s/scene, upscale) -> edit CapCut/Premiere -> mix.
+Sound: one warm meow (same clip, pitch 0), soft rain bed -18dB, gentle piano -12dB, sparkle chime S2 only.
+S1: Milo walks in gentle rain, lantern unlit, slow dolly-in, grey-blue light.
+S2: lantern lights warm gold, rain turns to sparkles, close-up, glow reflects in eyes.
+S3: shares light with friends under one big umbrella, wide pull-back, all dry, smiling.
+Consistency: reuse sheet/seed/ref/locks/audio; check scarf/eyes/fur each cut; reject/regenerate any drift.
